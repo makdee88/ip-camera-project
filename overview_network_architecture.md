@@ -7,9 +7,9 @@ This repository documents the architecture, setup, and network troubleshooting r
 | File | Description |
 | :--- | :--- |
 | [`README.md`](README.md) | System overview, network topology, and client routing options. |
-| [`01-initial-setup.md`](01-initial-setup.md) | Static Netplan IP configuration, Tailscale subnet routing, `iptables` NAT, and `xrdp` remote desktop setup. |
-| [`02-troubleshooting-and-fixes.md`](02-troubleshooting-and-fixes.md) | Detailed root-cause analysis and permanent resolutions for duplicate IPs, single-NIC hairpinning, and Intel `e1000e` latency spikes. |
-| [`03-verification-and-maintenance.md`](03-verification-and-maintenance.md) | Health-check commands, split-ping diagnostics, and Docker `FORWARD` chain compatibility notes. |
+| [`initial_setup_base_configuration.md`](initial_setup_base_configuration.md) | Static Netplan IP configuration, Tailscale subnet routing, `iptables` NAT, and `xrdp` remote desktop setup. |
+| [`overview_network_architecture.md`](overview_network_architecture.md) | Architecture |
+| [`verification_maintenance_runbook.md`](verification_maintenance_runbook.md) | Health-check commands, split-ping diagnostics, and Docker `FORWARD` chain compatibility notes. |
 
 ---
 
