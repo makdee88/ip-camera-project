@@ -37,5 +37,6 @@ It enables local LAN clients on `192.168.29.0/24` to route both general internet
    ▼
 [ISP Router: 192.168.29.1] ──────────────────────────────► Internet (WAN)
 
+```
 ## Refer Next
 | [`overview_network_architecture.md`](overview_network_architecture.md) | Overview of the implementation. |
