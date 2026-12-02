@@ -12,7 +12,7 @@
 
 ---
 
-## 2. Root Causes Identified & Resolved
+## 2. Issues Identified & Resolved
 
 | Issue | Symptom | Root Cause | Fix Applied |
 |---|---|---|---|
